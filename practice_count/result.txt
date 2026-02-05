@@ -1,0 +1,3 @@
+Char count: -858993460
+Word count: -858993460
+Line count: -858993460
